@@ -122,7 +122,7 @@ jobs:
       #     actions/upload-artifact (GitHub-owned, SHA-pinned)
       # OPENAI_API_KEY: required by SentinelLayer for LLM-based analysis.
       # fork_policy=block prevents fork PRs from accessing secrets.
-      - uses: mrrCarter/sentinelayer-v1-action@14ca51c75ca81fdb6e6b7668d417d6a5abc39018 # v1.3.4 (allowlisted)
+      - uses: mrrCarter/sentinelayer-v1-action@b13504565105b2496c5b1dbb7a3e9bf914c2a9f8 # v1 (current main)
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           openai_api_key: ${{ secrets.OPENAI_API_KEY }}
